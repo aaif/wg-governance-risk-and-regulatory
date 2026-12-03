@@ -3,12 +3,13 @@ Working Group: Governance, Risk & Regulatory Alignment (AAIF)
 Deliverable: Legal Context Schema (charter update, Operationalizing Governance)
 Status: Draft v0.1, for WG review. Not a working group deliverable until the group approves it by consensus.
 Last updated: December 3, 2026
-Lead: Sean McDermott
-Co-lead: Sriram Natarajan
+Leads: Sean McDermott, Sriram Natarajan
 License: CC-BY-4.0 (charter section 9)
 ---
 
 # Legal Context Schema
+
+**Disclosure:** the lead works on UnGovr.org and LexLint.io. UnGovr publishes the `urn:ungovr:` jurisdiction identifiers section 4 offers as a candidate (question 9); LexLint publishes the two open papers section 6 cites, and a law library that could be one source of legal-context data. The lead also proposed TRACE's `applicability-assessment` reference and GovOps' `x-jurisdictions` extension, and is listed as a contributor to Cedar RFC 101. Each is cited as one option, not the only way to do what it does.
 
 ## 1. What this is
 
