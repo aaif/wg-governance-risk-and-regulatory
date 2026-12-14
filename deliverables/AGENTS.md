@@ -5,7 +5,7 @@ All deliverables produced by the **Governance, Risk & Regulatory Alignment Worki
 ## Adding a New Deliverable
 
 1. Start from [`_TEMPLATE-deliverable.md`](_TEMPLATE-deliverable.md) so every deliverable includes consistent YAML frontmatter (`status`, `route`, `version`, `editors`, `working_group`, `last_updated`, `description`, `feedback`).
-2. Every new deliverable starts with **Draft** status. Name the file with a `DRAFT-` prefix followed by a kebab-case title (e.g., `DRAFT-legal-context-ingress-schema.md`).
+2. Every new deliverable starts with **Draft** status (`status: draft`). Name the file with a `DRAFT-` prefix followed by a kebab-case title (e.g., `DRAFT-legal-context-schema.md`).
 3. Add a row to the table in [`README.md`](README.md) in **alphabetical order by name** with Status set to **Draft** (or **Incubating** for specifications) and Last Modified set to `YYYY-MM-DD`.
 4. Open a GitHub Pull Request and link the tracking Issue for WG review.
 
@@ -14,7 +14,7 @@ All deliverables produced by the **Governance, Risk & Regulatory Alignment Worki
 - Use standard CommonMark syntax with ATX-style headings (`#`, `##`) and `YYYY-MM-DD` dates.
 - Update `last_updated` in YAML frontmatter and **Last Modified** in `deliverables/README.md` whenever content changes.
 - Keep the table in `deliverables/README.md` sorted alphabetically by name.
-- Clearly distinguish **binding statutory obligations** (shall/must) from **voluntary best-practice guidance** (should/may).
+- Clearly distinguish **binding statutory obligations** from **voluntary best-practice guidance** by citing the governing statute or provision. Reserve uppercase RFC 2119 keywords (`MUST`, `SHALL`, `SHOULD`, `MAY`) exclusively for normative conformance requirements in technical specifications.
 - Maintain vendor neutrality: do not endorse specific member companies or commercial products, and do not provide legal advice (per `../charter.md`).
 
 ## Moving a Deliverable from Draft to Final
@@ -26,7 +26,7 @@ When finalizing:
 1. Remove the `DRAFT-` prefix from the filename.
 2. Update `deliverables/README.md`: change Status to **Final**, update the link, and set Last Modified to `YYYY-MM-DD`.
 3. Add an approval note at the top of the deliverable (`> Approved by the GRRA WG on YYYY-MM-DD.`).
-4. If publishing externally as an **AAIF Technical Note** or graduating an **Incubating Specification**, follow the active AAIF technical output track.
+4. If publishing externally or graduating an incubating specification, follow the active AAIF publication and TC review track.
 
 ## Moving a Deliverable to Another Workstream
 
@@ -34,9 +34,9 @@ When a deliverable moves to a cross-WG workstream or another repository, retain 
 
 ## Status Values
 
-| Status | File Prefix | Meaning |
-|--------|-------------|---------|
-| Draft | `DRAFT-` | Work in progress; open for WG review and RFCs |
-| Incubating | `DRAFT-` | Incubating specification building multi-org adoption |
-| Final | *(none)* | Approved by WG consensus / Chair sign-off |
-| Moved | *(retained)* | Handed off to another workstream or repository; file remains as redirect |
+| Status | YAML `status` | File Prefix | Meaning |
+|--------|---------------|-------------|---------|
+| Draft | `draft` | `DRAFT-` | Work in progress; open for WG review and RFCs |
+| Incubating | `incubating` | `DRAFT-` | Incubating specification building multi-org adoption |
+| Final | `final` | *(none)* | Approved by WG consensus / Chair sign-off |
+| Moved | `moved` | *(retained)* | Handed off to another workstream or repository; file remains as redirect |

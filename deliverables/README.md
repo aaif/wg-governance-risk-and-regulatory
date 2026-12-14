@@ -2,7 +2,7 @@
 
 All deliverables produced by the **Governance, Risk & Regulatory Alignment Working Group (GRRA WG)**, listed alphabetically. See [`AGENTS.md`](AGENTS.md) for contributor and agent instructions, and [`_TEMPLATE-deliverable.md`](_TEMPLATE-deliverable.md) to start a new deliverable.
 
-| Name | AAIF Route | Status | Leads | Last Modified | Link |
+| Name | Route | Status | Leads | Last Modified | Link |
 |------|------------|--------|-------|---------------|------|
 | *(Deliverables added via PR)* | — | — | — | — | — |
 

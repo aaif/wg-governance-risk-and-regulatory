@@ -1,13 +1,13 @@
 ---
-status: working-draft # working-draft | incubating | guidance | reviewed
-route: guidance-recommendation # specification | guidance-recommendation | guidance-informational | working-document
+status: draft # draft | incubating | final | moved
+route: working-document # specification | guidance | report | working-document
 version: 0.1
 editors:
   - Name (Organization)
 working_group: governance-risk-and-regulatory
 last_updated: YYYY-MM-DD
-description: One-sentence summary for the deliverables index and AAIF Technical Notes.
-endorsement: Working group output — draft open for WG review.
+description: One-sentence summary for the deliverables index.
+endorsement: Draft for WG review; not yet approved by the working group.
 feedback: https://github.com/aaif/wg-governance-risk-and-regulatory/issues
 # For incubating specifications, also include:
 # incubation_started: YYYY-MM-DD
