@@ -4,7 +4,7 @@ All deliverables produced by the **Governance, Risk & Regulatory Alignment Worki
 
 ## Adding a New Deliverable
 
-1. Start from [`_TEMPLATE-deliverable.md`](_TEMPLATE-deliverable.md) so every deliverable includes consistent YAML frontmatter (`status`, `route`, `version`, `editors`, `working_group`, `last_updated`, `description`, `feedback`).
+1. Start from [`_TEMPLATE-deliverable.md`](_TEMPLATE-deliverable.md) so every deliverable includes consistent YAML frontmatter (`status`, `route`, `version`, `editors`, `working_group`, `last_updated`, `description`, `endorsement`, `feedback`).
 2. Every new deliverable starts with **Draft** status (`status: draft`). Name the file with a `DRAFT-` prefix followed by a kebab-case title (e.g., `DRAFT-legal-context-schema.md`).
 3. Add a row to the table in [`README.md`](README.md) in **alphabetical order by name** with Status set to **Draft** (or **Incubating** for specifications) and Last Modified set to `YYYY-MM-DD`.
 4. Open a GitHub Pull Request and link the tracking Issue for WG review.
